@@ -19,10 +19,11 @@ authors = [{ name = "Enactic, Inc." }]
 description = "LeRobot policy servers for OpenArm inference with dora-rs"
 license = { text = "Apache-2.0" }
 readme = "README.md"
-requires-python = ">=3.12"
+# draccus, used by LeRobot, can't be imported with Python 3.15 yet.
+requires-python = ">=3.12,<3.15"
 
 dependencies = [
-  "lerobot==0.6.1",
+  "lerobot==0.7.1",
   "pyarrow",
 ]
 
