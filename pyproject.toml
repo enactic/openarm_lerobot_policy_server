@@ -14,7 +14,7 @@
 
 [project]
 name = "openarm_lerobot_policy_server"
-version = "0.1.0"
+version = "0.2.0"
 authors = [{ name = "Enactic, Inc." }]
 description = "LeRobot policy servers for OpenArm inference with dora-rs"
 license = { text = "Apache-2.0" }
