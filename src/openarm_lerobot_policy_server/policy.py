@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""LeRobot 0.6.1 policy shared by the local and Docker policy servers.
+"""LeRobot 0.7.1 policy shared by the local and Docker policy servers.
 
 Since LeRobot 0.4, normalization no longer happens inside the policy: it moved
 into pre/post-processor pipelines that are stored alongside the weights on the
